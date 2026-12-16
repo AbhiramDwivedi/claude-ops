@@ -39,12 +39,6 @@
       "description": "Sets a project up from its actual code: conventions, lint and test hooks, a review checklist and agents with fixed models; revises it later from real sessions",
       "source": "./plugins/kit",
       "category": "productivity"
-    },
-    {
-      "name": "truss",
-      "description": "Runs a big goal as parallel crews of engineering-role agents: each crew's foreman delegates to your project's agents in its own worktree, a QC engineer checks the work, and the crews merge one at a time or as one PR",
-      "source": { "source": "git-subdir", "url": "https://github.com/AbhiramDwivedi/truss.git", "path": "plugins/truss", "ref": "main" },
-      "category": "productivity"
     }
   ]
 }
