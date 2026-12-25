@@ -178,7 +178,7 @@
    "superseded_by": null,
    "metric": "practices.usage",
    "check": "The plan-mode count describes the person's habits; it does not grade them. Never flag plan-mode use, high or low, as a gap.",
-   "notes": "Boris 2026-05-22: 'my #1 tip is: use auto mode'. Boris 2026-06-08 (status/2064034799711588805) gives 'why I use auto mode instead of plan mode'. Thariq 2026-09-23 (x.com/trq212/status/2102813194196758746): 'thinking of killing plan mode… I don't think the models need plan mode anymore'. These posts are newer than the docs and outweigh them. Staff experience, no data. x.com returns 402, so the quotes were not re-checked. In the docs, plan mode also uses the auto classifier: both are values of one permission-mode setting."
+   "notes": "Boris 2026-05-22: 'my #1 tip is: use auto mode'. Boris 2026-06-08 (status/2064034799711588805) gives 'why I use auto mode instead of plan mode'. Thariq 2026-09-23 (x.com/trq212/status/2102813194196758746): 'thinking of killing plan mode… I don't think the models need plan mode anymore'. These posts are newer than the docs and outweigh them. Staff experience, no data. x.com returns 402, so the quotes were not re-checked. In the docs, plan mode also uses the auto classifier: both are values of one permission-mode setting. Boris 2026-12-23 (https://x.com/bcherny/status/2135821781680509089, tip 3 of 12): 'I use auto mode for everything'; when it blocks something it shouldn't, run /permissions to allow it."
   },
   {
    "id": "specific-prompts",
@@ -195,11 +195,11 @@
    },
    "grade": "anthropic-advice",
    "models": "any",
-   "status": "current",
+   "status": "contested",
    "superseded_by": null,
    "metric": "rework.correction_rate",
    "check": "A high correction rate may reflect vague prompts, but it also reflects hard tasks and model changes; use samples to judge, never the rate alone.",
-   "notes": "Costs doc: vague requests 'trigger broad scanning'. Economic Index (2026-01-15) shows prompt and response sophistication correlate; no causal claim. Corroborated by Karpathy's field notes (section VI Goal-Driven Execution: define a verifiable success criterion before coding and state the plan for multi-step work so a wrong approach is caught early; https://gist.github.com/DiTo97/e734f688f6f63fc45211142c0e43d307; opinion, not measured)."
+   "notes": "Costs doc: vague requests 'trigger broad scanning'. Economic Index (2026-01-15) shows prompt and response sophistication correlate; no causal claim. Corroborated by Karpathy's field notes (section VI Goal-Driven Execution: define a verifiable success criterion before coding and state the plan for multi-step work so a wrong approach is caught early; https://gist.github.com/DiTo97/e734f688f6f63fc45211142c0e43d307; opinion, not measured). Contested by Boris 2026-12-23 (see goal-not-steps): current models need the goal, not step-by-step orders. Both sides still want a clear outcome and pointers to evidence; they differ on how much of the how to spell out."
   },
   {
    "id": "respect-task-scope",
@@ -507,7 +507,7 @@
    "superseded_by": null,
    "metric": "practices.usage",
    "check": "Worktree use and overlapping sessions show the habit. They do not show it paid off.",
-   "notes": "METR transcripts of 7 staff: more concurrent agents went with higher estimated time savings, but n=7 and METR calls it a soft upper bound. Boris's 'single biggest productivity unlock' posts are secondary and left out."
+   "notes": "METR transcripts of 7 staff: more concurrent agents went with higher estimated time savings, but n=7 and METR calls it a soft upper bound. Boris's 'single biggest productivity unlock' posts are secondary and left out. Boris 2026-12-23 has moved from many local checkouts to Projects and cloud sessions (see projects-for-big-work, run-work-in-cloud); he still works in parallel."
   },
   {
    "id": "projects-for-big-work",
@@ -527,7 +527,200 @@
    "superseded_by": null,
    "metric": null,
    "check": "Cloud threads leave no transcript on this machine, so the audit cannot see Project use. Never a gap: raise it only as an option when samples show the person cycling between many sessions of one repo to unblock them. Terminal use is not a mistake.",
-   "notes": "Boris: 'I do 95% of my work in Projects, and 5% in Tag'. He says many terminal tabs with checkouts of the same repo 'fragments your attention', and that he works on a few Projects at a time and gives them big tasks. He adds 'There's no one size fits all approach'. Staff experience, no data. The maintainer supplied the full post text; the date comes from secondary coverage. Docs (https://code.claude.com/docs/en/claude-projects, fetched 2026-12-25): Projects are in public beta; each thread is a full session, so usage limits come sooner; cloud threads do not load a repo's .claude/settings.json hooks, permission rules or env, nor its .mcp.json servers. For one task that fits in a session, the docs point to a single session."
+   "notes": "Boris, tip 1 of 12: 'I do 95% of my work in Projects, and 5% in Tag'. He says many terminal tabs with checkouts of the same repo 'fragments your attention', and that he works on a few Projects at a time and gives them big tasks. He adds 'There's no one size fits all approach'. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25. Docs (https://code.claude.com/docs/en/claude-projects, fetched 2026-12-25): Projects are in public beta; each thread is a full session, so usage limits come sooner; cloud threads do not load a repo's .claude/settings.json hooks, permission rules or env, nor its .mcp.json servers. For one task that fits in a session, the docs point to a single session."
+  },
+  {
+   "id": "run-work-in-cloud",
+   "claim": "Run long or parallel work in cloud sessions, and keep local sessions for tasks that need your machine.",
+   "improves": [
+    "speed"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Cloud sessions leave no transcript on this machine. Never a gap: raise it only as an option when samples show local runs cut short by a sleeping or crashed laptop, or time lost to checkout upkeep.",
+   "notes": "Boris, tip 2 of 12: 'I run everything in the cloud'. He had to keep his laptop open, maintain several checkouts and clean up old worktrees. He keeps local sessions for 'local-only tasks'. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
+  },
+  {
+   "id": "verify-skill-end-to-end",
+   "claim": "Give Claude a way to test its work end to end, written up as a 'verify' skill in the relevant .claude/skills/ folder.",
+   "improves": [
+    "quality",
+    "rework"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": "verification.check_after_last_edit",
+   "check": "A gap only when work reported done later needed a fix that running the product would have caught. The metric misses browser, simulator and other end-to-end checks, so a low share alone proves nothing.",
+   "notes": "Boris, tip 4 of 12: 'Your results will be way better if Claude can verify its work.' He names the iOS simulator, the Chrome extension and a Docker container as ways to test, and says skills can nest by folder. This is a real check, not the generic 'verify your work' line that avoid-verification-boilerplate-opus-5 warns against. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
+  },
+  {
+   "id": "routines-for-maintenance",
+   "claim": "Put recurring maintenance (dead code, flaky tests, stale docs, CI speed) on a schedule with routines.",
+   "improves": [
+    "speed",
+    "quality"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Never a gap on its own. Raise it only when samples show the person asking for the same upkeep task again and again.",
+   "notes": "Boris, tip 5 of 12: 'I use routines for a whole bunch of maintenance-style tasks every week'. To start one, 'just ask Claude or Tag'. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
+  },
+  {
+   "id": "goal-not-steps",
+   "claim": "State the outcome you want and where the evidence is; do not script the steps.",
+   "improves": [
+    "speed",
+    "quality"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Sample readers judge this. A gap only when samples show step-by-step prompts that Claude followed to a poor result. A short prompt is not a gap unless its corrections are classed unclear_ask.",
+   "notes": "Boris, tip 6 of 12: 'just give Claude a high level prompt the way you would a coworker'. His good example still names the goal, the data source and the bar: 'fix the root causes for all our flakies. use the data from ci to find flakes. be exhaustive. do it weekly.' Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
+  },
+  {
+   "id": "connect-work-context",
+   "claim": "Give Claude the tools and MCP servers you work from, so it sees the context you do.",
+   "improves": [
+    "quality"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821795576156378",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Server setup is not in the metrics. A gap only when samples show Claude wrong for lack of facts held in a tool it could not reach, or the person pasting them in by hand.",
+   "notes": "Boris, tip 7 of 12: When Claude gets a call wrong he asks 'what is the context Claude would have needed to do this better?' He keeps GitHub, Datadog, Slack, BigQuery, Google Docs and a few others in every session. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
+  },
+  {
+   "id": "document-principles-in-repo",
+   "claim": "Keep product principles, design principles and the threat model in the repo, for example docs/PRODUCT.md, docs/DESIGN.md and docs/SECURITY.md.",
+   "improves": [
+    "quality"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Never a gap for a missing file. Raise it only when samples show repeated corrections about product, design or security intent that no file states.",
+   "notes": "Boris, tip 8 of 12: 'I have started experimenting with putting these in my repos'. Without a threat model, Claude 'can assume the worst and be overly conservative'. These are separate docs, not CLAUDE.md lines, so keep-claude-md-short still holds. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
+  },
+  {
+   "id": "automate-code-review",
+   "claim": "Have Claude review every pull request, in CI or with /code-review, at an effort level you choose.",
+   "improves": [
+    "quality",
+    "rework"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": "verification.review_after_edits",
+   "check": "Reviews in CI or by a person do not show in local transcripts, so few reviews is a question, not proof. A gap only when unreviewed work later needed fixes.",
+   "notes": "Boris, tip 9 of 12: Most reviews, stewarding and approvals at Anthropic 'are done by Claude'. 'For a cheap and fast review use low effort. Personally I run all my reviews in CI'. Letting Claude approve too is a team policy choice; do not recommend it from transcripts. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25.",
+   "suggest": [
+    {
+     "name": "/code-review",
+     "kind": "skill",
+     "what": "Reviews the current diff for bugs, at the effort level you give it.",
+     "url": "https://code.claude.com/docs/en/code-review"
+    }
+   ]
+  },
+  {
+   "id": "optimize-to-measured-target",
+   "claim": "For optimization, give Claude a number to hit and a way to measure it, and have it iterate until it gets there.",
+   "improves": [
+    "quality",
+    "speed"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Sample readers judge this. A gap only when samples show optimization work with no target or measurement that had to be redone.",
+   "notes": "Boris, tip 10 of 12: He says Claude has been excellent at this since Opus 4.8. Example: 'make it so when I click the blue button the page loads in <500ms. keep iterating and testing till you hit that'. He pairs it with tip 4, a way to check the work. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
+  },
+  {
+   "id": "ask-for-bigger-tasks",
+   "claim": "Ask for a bigger version of the task than you think Claude can do, and retry in a month or two if it fails.",
+   "improves": [
+    "speed"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Never a gap: transcripts cannot show the task the person did not ask for. Raise it only as an experiment, when samples show many small related asks that could have been one.",
+   "notes": "Boris, tip 12 of 12: 'Instead of fixing a test, have it fix all the tests and keep them fixed.' He still wants to be kept 'in the loop on key architectural decisions'. A bigger ask needs a stated scope; see respect-task-scope. Staff experience, no data. Full text read on threadnavigator.com/thread/2135821781680509089, 2026-12-25."
   },
   {
    "id": "sonnet-for-most-coding",
@@ -735,7 +928,7 @@
    "superseded_by": null,
    "metric": "practices.usage",
    "check": "MCP tools are now deferred by default, so the cost gap is smaller. Do not flag MCP use without evidence of definition-token cost.",
-   "notes": "Costs doc and best-practices call CLI the most context-efficient option; partly stale."
+   "notes": "Costs doc and best-practices call CLI the most context-efficient option; partly stale. Boris 2026-12-23 runs several MCP servers in every session for context (see connect-work-context), which weakens the advice to avoid them."
   },
   {
    "id": "auto-mode-for-permission-prompts",
