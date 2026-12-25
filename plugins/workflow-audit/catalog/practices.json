@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-10",
+ "updated": "2026-12-25",
  "practices": [
   {
    "id": "provide-runnable-check",
@@ -508,6 +508,26 @@
    "metric": "practices.usage",
    "check": "Worktree use and overlapping sessions show the habit. They do not show it paid off.",
    "notes": "METR transcripts of 7 staff: more concurrent agents went with higher estimated time savings, but n=7 and METR calls it a soft upper bound. Boris's 'single biggest productivity unlock' posts are secondary and left out."
+  },
+  {
+   "id": "projects-for-big-work",
+   "claim": "Give a big or ongoing task to a Claude Code Project and let Claude split it into threads, instead of cycling between terminal tabs to keep sessions unblocked.",
+   "improves": [
+    "speed"
+   ],
+   "source": {
+    "url": "https://x.com/bcherny/status/2135821783450460597",
+    "author": "Boris Cherny",
+    "kind": "staff-post",
+    "date": "2026-12-23"
+   },
+   "grade": "anthropic-staff",
+   "models": "any",
+   "status": "current",
+   "superseded_by": null,
+   "metric": null,
+   "check": "Cloud threads leave no transcript on this machine, so the audit cannot see Project use. Never a gap: raise it only as an option when samples show the person cycling between many sessions of one repo to unblock them. Terminal use is not a mistake.",
+   "notes": "Boris: 'I do 95% of my work in Projects, and 5% in Tag'. He says many terminal tabs with checkouts of the same repo 'fragments your attention', and that he works on a few Projects at a time and gives them big tasks. He adds 'There's no one size fits all approach'. Staff experience, no data. The maintainer supplied the full post text; the date comes from secondary coverage. Docs (https://code.claude.com/docs/en/claude-projects, fetched 2026-12-25): Projects are in public beta; each thread is a full session, so usage limits come sooner; cloud threads do not load a repo's .claude/settings.json hooks, permission rules or env, nor its .mcp.json servers. For one task that fits in a session, the docs point to a single session."
   },
   {
    "id": "sonnet-for-most-coding",
